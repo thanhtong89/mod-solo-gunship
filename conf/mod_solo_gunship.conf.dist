@@ -1,0 +1,16 @@
+[worldserver]
+
+###################################################################################################
+# Solo Gunship - Icecrown Citadel Gunship Battle solo tuning
+###################################################################################################
+
+# Enable the module.
+# Default: 1 (enabled)
+
+SoloGunship.Enable = 1
+
+# Multiplier applied to Incinerating Blast damage when exactly one non-GM player
+# is present in the instance. Higher values shorten the gunship fight proportionally.
+# Default: 20.0
+
+SoloGunship.IncineratingBlastMultiplier = 20.0
